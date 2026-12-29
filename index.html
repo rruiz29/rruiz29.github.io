@@ -18,13 +18,13 @@
 }
 [data-theme=light]{
  color-scheme:light;--bg:#fafcfe;--night:#fff;--section:#eff4f8;--panel:#fff;--soft:#eaf1f6;--nav:#fafcfefc;
- --ink:#0b1c2a;--body:#324860;--sub:#4c6375;--line:#cedae3;--border:#9aafbf;--a:#006d60;--sky:#12649e;--water:#009b9c;--periwinkle:#5a71d0;--violet:#6d41b4;--peach:#ad402e;--sun:#845614;--button:#006c5f;--btntext:#fff;
+ --ink:#0b1c2a;--:#324860;--sub:#4c6375;--line:#cedae3;--border:#9aafbf;--a:#006d60;--sky:#12649e;--water:#009b9c;--periwinkle:#5a71d0;--violet:#6d41b4;--peach:#ad402e;--sun:#845614;--button:#006c5f;--btntext:#fff;
  --glow:#00bda915;--ray:#7287ff1a;--mild:#006d600b;--rule:#c9d6e0;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:var(--height);-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body,h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0}
-body{background:var(--bg);color:var(--body);font:400 16px/1.58 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+,h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0}
+{background:var(--bg);color:var(--);font:400 16px/1.58 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 button,a,input{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
 a{text-decoration:none}
 button{border:none;background:none;cursor:pointer;padding:0}
@@ -61,7 +61,7 @@ nav a[aria-current]:after{content:'';position:absolute;bottom:2px;left:0;right:0
 #overview{overflow:clip;position:relative;background:radial-gradient(ellipse 29% 56% at 70% 54%,var(--glow),transparent),radial-gradient(ellipse 32% 60% at 90% 48%,var(--ray),transparent)}
 .hero{display:flex;align-items:center;min-height:clamp(654px,calc(92svh - var(--height)),880px);padding-block:clamp(55px,6.6vh,98px);position:relative}
 .intro{width:55%;position:relative;z-index:2}
-.meta{gap:19px;color:var(--body);font-size:15px}
+.meta{gap:19px;color:var(--);font-size:15px}
 .place{gap:7px;white-space:nowrap}
 .place .ic{color:var(--sub);width:18px}
 .avail{position:relative;z-index:4}
@@ -1535,4 +1535,4 @@ $('#printcv').onclick=()=>window.print();
  initialView();showTarget()
 })();
 
-})();</script></body></html>
+})();</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f888dc4969c147b78ef73dc150eb1f55"}'></script><!-- End Cloudflare Web Analytics --></body></html>
